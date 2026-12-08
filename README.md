@@ -7,6 +7,8 @@ X is `I x J` and Y is `I x K`. Each pixel is `0` (black) or `1` (white).
 
 - `image_compare.py`: the algorithm, the assignment's example with every D
   matrix printed, and timing tests.
+- `CS627_Unit4_IP_Image_Compare.docx`: the paper (portfolio of Units 1–3
+  plus the Unit 4 design, optimality and complexity analysis).
 - `test_image_compare.py`: unit tests, including a check of every D entry
   against a plain recursive definition.
 
